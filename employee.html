@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee List</title>
+    <!-- font awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- style -->
+    <style>
+        body {
+            background-image: url('https://t4.ftcdn.net/jpg/07/26/19/77/360_F_726197707_yQV7Guc8UV4AwfIMRujuNYC0fAU4XCCF.jpg');
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+
+        h1 {
+            color: #4B0082;
+        }
+
+        .box {
+            border: none;
+            border-radius: 8px;
+            background-color: transparent;
+        }
+
+        .para {
+            font-weight: bold;
+            color: darkviolet;
+        }
+
+        .btn {
+            background-color: blueviolet;
+            border: none;
+            border-radius: 5px;
+            width: 85px;
+            height: 40px;
+            color: white;
+            cursor: pointer;
+        }
+
+        .box input::placeholder {
+            text-align: center;
+        }
+
+
+        .col-4 {
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="row">
+        <div class="col-4"></div>
+        <div class="col-4">
+            <h1>Employee Details</h1>
+            <p class="para">Add The Details Of Employee In The Bellow Form</p>
+            <div class="box">
+                <input type="text" placeholder="Enter employee name" id="empName" style=" width:140px; height:20px;">
+                <input type="text" placeholder="Enter phone number" id="empPhone"
+                    style="width: 140px; height: 20px; margin: 10px;">
+                <button class="btn" onclick="addTask()">Add Details</button>
+            </div>
+            <ul type="none" id="todoList"></ul>
+        </div>
+        <div class="col-4"></div>
+    </div>
+</body>
+<script src="./employee.js"></script>
+
+</html>
